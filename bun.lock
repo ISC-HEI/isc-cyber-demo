@@ -5,11 +5,11 @@
     "": {
       "name": "isc-cyber-demo",
       "dependencies": {
+        "@isc-hei/design": "github:ISC-HEI/isc-design#v0.3.4",
         "@zxcvbn-ts/core": "^3.0.4",
         "@zxcvbn-ts/language-common": "^3.0.4",
         "@zxcvbn-ts/language-fr": "^3.0.2",
         "canvas-confetti": "^1.9.4",
-        "@isc-hei/design": "github:ISC-HEI/isc-design#v0.3.2",
         "vue": "^3.5.0",
       },
       "devDependencies": {
@@ -27,7 +27,7 @@
 
     "@babel/types": ["@babel/types@7.29.8", "", { "dependencies": { "@babel/helper-string-parser": "^7.29.7", "@babel/helper-validator-identifier": "^7.29.7" } }, "sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg=="],
 
-    "@isc-hei/design": ["@isc-hei/design@github:ISC-HEI/isc-design#8decfb9", { "peerDependencies": { "canvas-confetti": "^1.9.0", "vue": "^3.5.0" }, "optionalPeers": ["canvas-confetti"] }, "ISC-HEI-isc-design-8decfb9", "sha512-RfyxkcqDhBlmlJeNkXv4TgwPHxPgMDINyyc/pgrH1y1UW7iaPkf6QY4AeTWs0hYhdxT9oNTHWPG0BLwyyHppBg=="],
+    "@isc-hei/design": ["@isc-hei/design@github:ISC-HEI/isc-design#413b3da", { "peerDependencies": { "canvas-confetti": "^1.9.0", "vue": "^3.5.0" }, "optionalPeers": ["canvas-confetti"] }, "ISC-HEI-isc-design-413b3da", "sha512-J1CuPH4slxQ3Jm262xbwzJH00zDgCU1ahuGHVyPO7YaosSlF3htshvGy1gedjxn6YSgSwXLUQpGYMJqOPWXtUg=="],
 
     "@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.6.0", "", {}, "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw=="],
 

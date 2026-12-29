@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@isc-hei/design": "github:ISC-HEI/isc-design#v0.3.2",
+    "@isc-hei/design": "github:ISC-HEI/isc-design#v0.3.4",
     "@zxcvbn-ts/core": "^3.0.4",
     "@zxcvbn-ts/language-common": "^3.0.4",
     "@zxcvbn-ts/language-fr": "^3.0.2",
